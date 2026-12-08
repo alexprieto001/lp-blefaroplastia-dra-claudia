@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Blefaroplastia em Marília | Dra. Claudia Ottaiano, oftalmologista</title>
+<meta name="description" content="Cirurgia das pálpebras com uma oftalmologista especialista em plástica ocular. Resultado natural, planejado para o seu olhar. Particular e Unimed em Marília/SP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --porcelain:#f5f4ef;--sand:#e3e1d6;--stone:#d6d4c7;
+  --night:#3e4537;--night-2:#474f40;--ink:#2b2e26;--muted:#5c5f55;--sage:#a9b09a;
+  --gold:#c4a57a;--bronze:#8a6a47;--bronze-deep:#5e4a33;
+  --hair:#2b2e261a;--hair-dark:#f5f4ef1f;
+  --display:'Red Hat Display',Arial,sans-serif;--sans:'Red Hat Text',Arial,sans-serif;
+  --gutter:clamp(1rem,4vw,3.5rem);--nav-h:4.5rem;
+  --ease-out:cubic-bezier(.215,.61,.355,1);--ease-io:cubic-bezier(.4,0,.2,1)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-h)}
+body{margin:0;background:var(--porcelain);color:var(--night);font-family:var(--sans);font-size:1.125rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.noise{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.035;background:url(noise.png) 0 0/128px 128px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;z-index:100;background:#fff;padding:.6rem 1rem}
+.wrap{width:100%;max-width:88rem;padding-inline:var(--gutter);margin-inline:auto}
+.display-xl{font-family:var(--display);letter-spacing:-.035em;font-size:clamp(2.4rem,5.4vw,4.75rem);font-weight:500;line-height:1.02;margin:0}
+.display-lg{font-family:var(--display);letter-spacing:-.03em;font-size:clamp(1.9rem,3.4vw,3rem);font-weight:500;line-height:1.08;margin:0}
+.muted{color:var(--muted)}
+.on-dark .muted{color:rgba(245,244,239,.7)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.25rem;padding:.85rem 1.4rem;border-radius:.75rem;border:1px solid transparent;font-size:1rem;font-weight:500;line-height:1.2;text-decoration:none;letter-spacing:.005em;transition:background-color .45s var(--ease-out),color .45s var(--ease-out),border-color .45s var(--ease-out),transform .5s var(--ease-out)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:1.1em;height:1.1em}
+.btn-primary{background:var(--night);color:var(--porcelain)}.btn-primary:hover{background:var(--night-2)}
+.btn-gold{background:var(--gold);color:var(--ink)}.btn-gold:hover{background:#d2b78f}
+.btn-ghost{border-color:var(--hair);background:transparent}.btn-ghost:hover{border-color:var(--night)}
+.link-draw{background-image:linear-gradient(currentColor,currentColor);background-position:0 100%;background-repeat:no-repeat;background-size:0% 1px;padding-bottom:2px;text-decoration:none;transition:background-size .5s var(--ease-out);font-weight:500}
+.link-draw:hover,.link-draw:focus-visible{background-size:100% 1px}
+.gold{color:var(--gold)}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.on-dark :focus-visible{outline-color:var(--gold)}
+
+/* ---------- header ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:var(--nav-h);transition:background-color .4s var(--ease-out),color .4s var(--ease-out),border-color .4s;border-bottom:1px solid transparent}
+.nav-in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding-left:max(var(--gutter),calc((100vw - 88rem)/2 + var(--gutter)));padding-right:max(var(--gutter),calc((100vw - 88rem)/2 + var(--gutter)))}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--display);font-weight:500;font-size:1.2rem;letter-spacing:-.02em;white-space:nowrap}
+.brand svg{width:26px;height:16px;color:var(--bronze)}
+.nav-links{display:flex;align-items:center;gap:1.25rem;margin-right:auto;margin-left:.5rem}
+.nav-links a{text-decoration:none;font-size:.9rem;opacity:.78;transition:opacity .3s}
+.nav-links a:hover{opacity:1}
+.nav-cta{min-height:2.6rem;padding:.55rem 1rem;font-size:.9rem;opacity:0;pointer-events:none;transform:translateY(-4px);transition:opacity .4s var(--ease-out),transform .4s var(--ease-out),background-color .4s,color .4s}
+.nav.solid{background:rgba(245,244,239,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom-color:var(--hair)}
+.nav.solid .nav-cta{opacity:1;pointer-events:auto;transform:none}
+.nav.dark{background:rgba(62,69,55,.94);color:var(--porcelain);border-bottom-color:var(--hair-dark)}
+.nav.dark .brand svg{color:var(--gold)}
+.nav.dark .nav-cta{background:var(--gold);color:var(--ink)}
+.menu-btn{display:none;background:none;border:1px solid var(--hair);border-radius:.6rem;padding:.45rem .8rem;font-size:.85rem}
+.nav.dark .menu-btn{border-color:var(--hair-dark)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;display:flex;align-items:stretch;min-height:100svh;overflow:hidden;background:var(--porcelain)}
+.hero-photo{position:relative;order:2;margin-left:auto;flex-shrink:0;height:100svh;width:min(calc(100svh * var(--ratio)),46vw);overflow:hidden;background:#5b4d47}
+.hero-frame{position:absolute;top:0;left:50%;height:100%;transform:translateX(-50%);aspect-ratio:var(--ratio)}
+.hero-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:saturate(.9)}
+.hero-cap{position:absolute;inset:auto 0 0 0;padding:4rem 2rem 1.75rem;background:linear-gradient(0deg,rgba(62,69,55,.88),rgba(62,69,55,.62) 45%,transparent);color:var(--porcelain);font-size:.9375rem;line-height:1.35;margin:0}
+.hero-cap b{display:block;font-weight:500}
+.hero-cap span{opacity:.8}
+.hero-text{order:1;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--nav-h) + 2rem) var(--gutter) 12svh max(var(--gutter),calc((100vw - 88rem)/2 + var(--gutter)))}
+.hero-text .inner{max-width:44rem}
+.hero h1{font-size:clamp(2.75rem,4.1vw,4.25rem)}
+.line-mask{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.line-inner{display:block;will-change:transform}
+.hero-lead{font-size:1.375rem;font-weight:500;line-height:1.35;margin:1.75rem 0 .5rem}
+.hero-sub{margin:0;max-width:32rem}
+.hero-actions{display:flex;align-items:center;gap:1.75rem;margin-top:2.25rem;flex-wrap:wrap}
+.hero-mobile-id{display:none}
+
+@keyframes enter-photo{0%{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+@keyframes enter-line{0%{transform:translateY(105%)}to{transform:none}}
+@keyframes enter-up{0%{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes sy{0%{transform:scaleY(0)}to{transform:none}}
+@keyframes sx{0%{transform:scaleX(0)}to{transform:none}}
+@keyframes fade{0%{opacity:0}to{opacity:1}}
+.enter-photo{animation:enter-photo .9s var(--ease-out) both}
+.hero h1 .line-inner{animation:enter-line .75s var(--ease-out) both;animation-delay:calc(80ms + var(--i,0) * 80ms)}
+.enter-up{animation:enter-up .65s var(--ease-out) both;animation-delay:var(--d,0s)}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.rv.in{opacity:1;transform:none}
+
+.pad{padding-block:clamp(4rem,8vw,6rem)}
+
+/* ---------- resultados (dark) ---------- */
+.dark{background:var(--night);color:var(--porcelain)}
+.res-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:3rem 4rem;margin-top:0}
+.res-head p{margin:.9rem 0 0;max-width:30rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem}
+.chip{min-height:2.75rem;padding:0 1rem;border-radius:.625rem;border:1px solid var(--hair-dark);background:transparent;color:rgba(245,244,239,.85);font-size:.875rem;transition:.3s}
+.chip:hover{border-color:rgba(169,176,154,.7);color:var(--porcelain)}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--sage);color:var(--ink)}
+.cases{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:.15rem}
+.case-btn{width:100%;display:flex;align-items:center;gap:1rem;padding:.5rem;border:0;border-radius:.75rem;background:transparent;text-align:left;color:rgba(245,244,239,.65);transition:.3s}
+.case-btn:hover{color:var(--porcelain)}
+.case-btn[aria-pressed=true]{background:var(--night-2);color:var(--porcelain)}
+.case-thumb{width:3.25rem;height:3.25rem;border-radius:.5rem;overflow:hidden;flex-shrink:0;background:#efe6dc}
+.case-thumb svg{width:100%;height:100%}
+.case-btn b{display:block;font-weight:500;font-size:.95rem;line-height:1.3}
+.case-btn small{display:block;font-size:.8rem;opacity:.7;margin-top:.15rem}
+.case-btn.hidden{display:none}
+.viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+.seg{display:flex;gap:.25rem;padding:.25rem;border:1px solid var(--hair-dark);border-radius:.75rem}
+.seg button{min-height:2.5rem;padding:0 .9rem;border:0;border-radius:.5rem;background:transparent;color:rgba(245,244,239,.75);font-size:.875rem;transition:.3s}
+.seg button[aria-pressed=true]{background:var(--porcelain);color:var(--night)}
+.marks-btn{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 .75rem;border:0;border-radius:.75rem;background:transparent;color:rgba(245,244,239,.6);font-size:.875rem}
+.marks-btn[aria-pressed=true]{color:var(--gold)}
+.marks-btn svg{width:16px;height:16px}
+.compare{position:relative;aspect-ratio:4/5;max-width:34rem;border-radius:1rem;overflow:hidden;background:#efe6dc;user-select:none;touch-action:pan-y}
+.compare .layer{position:absolute;inset:0}
+.compare .layer svg{width:100%;height:100%}
+.compare .after{clip-path:inset(0 0 0 var(--pos,50%))}
+.compare-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:5}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:1px;background:var(--sage);pointer-events:none;z-index:4}
+.handle span{position:absolute;top:50%;left:50%;width:2.6rem;height:2.6rem;border-radius:50%;transform:translate(-50%,-50%);background:rgba(62,69,55,.75);border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);backdrop-filter:blur(4px)}
+.tag{position:absolute;top:1rem;z-index:3;font-size:.75rem;font-weight:500;color:var(--night);background:rgba(245,244,239,.85);padding:.25rem .6rem;border-radius:.4rem}
+.tag.l{left:1rem}.tag.r{right:1rem}
+.compare.side{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:8/5;max-width:none}
+.compare.side .layer{position:relative}
+.compare.side .after{clip-path:none;border-left:1px solid var(--sage)}
+.compare.side .compare-range,.compare.side .handle{display:none}
+.compare .credit{position:absolute;left:1rem;bottom:.9rem;z-index:3;font-size:.72rem;color:var(--ink)}
+.mk{transition:opacity .4s}
+.marks-off .mk{opacity:0}
+.case-desc{margin:1.25rem 0 0;max-width:34rem;color:rgba(245,244,239,.75);font-size:1rem}
+.case-cta{display:inline-block;margin-top:1rem;color:var(--gold);font-size:.95rem}
+.disclaimer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--hair-dark);font-size:.8rem;color:rgba(245,244,239,.75);max-width:62rem}
+
+/* ---------- sobre ---------- */
+.sobre{border-top:1px solid var(--hair-dark)}
+.sobre-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:3rem 5rem;align-items:center}
+.sobre-photo{aspect-ratio:4/5;border-radius:1rem;overflow:hidden;background:#2a2622}
+.sobre-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.sobre-copy p{margin:1.1rem 0 0;color:rgba(245,244,239,.78);max-width:38rem}
+.sobre-copy p.gold{color:var(--gold);font-weight:500}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 2rem;margin-top:2.5rem;max-width:38rem}
+.facts small{display:block;font-size:.8rem;color:var(--sage)}
+.facts span{display:block;font-size:.95rem}
+
+/* ---------- ruler steps ---------- */
+.ruler{position:relative;margin-top:3rem;height:18px;border-top:1px solid rgba(43,46,38,.35);background:repeating-linear-gradient(90deg,rgba(43,46,38,.3) 0 1px,transparent 1px 20px) top/100% 8px no-repeat}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem}
+.steps.six{grid-template-columns:repeat(6,1fr)}
+.step{position:relative;padding-top:.5rem}
+.step:before{content:'';position:absolute;top:-18px;left:0;width:1px;height:18px;background:rgba(43,46,38,.5)}
+.step .n{font-family:var(--display);font-size:2.2rem;line-height:1;color:var(--bronze);font-weight:400}
+.step h3{font-family:var(--sans);font-size:1.05rem;font-weight:500;margin:.8rem 0 .25rem}
+.step p{margin:0;font-size:.92rem;color:var(--muted);line-height:1.5}
+.steps.six .n{font-size:1.15rem;font-weight:500;letter-spacing:-.01em;color:var(--bronze-deep)}
+
+/* ---------- dúvidas ---------- */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 4rem;margin-top:2.5rem}
+.faq-col h3{font-size:.85rem;font-weight:500;color:var(--bronze-deep);margin:0 0 .75rem}
+details{border-top:1px solid var(--hair)}
+details:last-child{border-bottom:1px solid var(--hair)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 0;font-weight:500;font-size:1rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:1.25rem;font-weight:300;color:var(--muted);transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:0 0 1.1rem;font-size:.95rem;color:var(--muted);max-width:36rem}
+.faq-more{margin-top:2rem;font-size:1rem;color:var(--muted)}
+.faq-more a{color:var(--bronze-deep)}
+
+/* ---------- final + footer ---------- */
+.final{display:grid;grid-template-columns:1fr auto;gap:2rem 4rem;align-items:end}
+.final p{margin:1.25rem 0 0;max-width:34rem;color:rgba(245,244,239,.72);font-size:1rem}
+.final-actions{display:flex;flex-direction:column;align-items:flex-end;gap:.8rem}
+.final-actions .row{display:flex;align-items:center;gap:1.5rem}
+.final-actions small{font-size:.85rem;color:rgba(245,244,239,.6)}
+.foot{margin-top:5rem;padding-top:2.5rem;border-top:1px solid var(--hair-dark);display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;font-size:.9rem}
+.foot h4{margin:0 0 .6rem;font-size:.8rem;font-weight:500;color:var(--sage)}
+.foot p{margin:0 0 .3rem;color:rgba(245,244,239,.8)}
+.foot a{text-decoration:none}.foot a:hover{color:var(--gold)}
+.foot .ig{display:inline-flex;align-items:center;gap:.5rem}
+.foot .ig svg{width:1.25rem;height:1.25rem;flex-shrink:0}
+.foot .brand svg{color:var(--gold)}
+.legal{margin-top:2.5rem;font-size:.75rem;color:rgba(245,244,239,.75);max-width:52rem}
+
+/* ---------- responsive ---------- */
+@media (max-width:1023px){
+  .nav-links{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:.5rem var(--gutter) 1rem;background:var(--porcelain);border-bottom:1px solid var(--hair)}
+  .nav.dark .nav-links{background:var(--night)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 0;border-bottom:1px solid var(--hair);opacity:1}
+  .menu-btn{display:block;margin-left:auto}
+  .nav-cta{display:none}
+  .nav{background:rgba(245,244,239,.92);backdrop-filter:blur(10px)}
+  .hero{flex-direction:column;min-height:auto;padding-top:var(--nav-h)}
+  .hero-photo{order:0;width:100%;height:min(52svh,118vw);margin:0}
+  .hero-frame{left:0;right:0;width:100%;height:auto;top:0;transform:none}
+  .hero-cap{display:none}
+  .enter-photo{animation:none}
+  .hero-text{padding:2rem var(--gutter) 3rem}
+  .hero-mobile-id{display:block;margin:1.5rem 0 0;font-size:.9375rem;color:var(--muted)}
+  .hero-actions{flex-direction:column;align-items:stretch;gap:1rem}
+  .hero-actions .link-draw{align-self:flex-start}
+  .res-grid,.sobre-grid,.faq-grid,.final{grid-template-columns:minmax(0,1fr)}
+  .compare{max-width:none}
+  .compare.side{aspect-ratio:8/5}
+  .cases{display:flex;overflow-x:auto;gap:.5rem;margin-inline:calc(-1 * var(--gutter));padding-inline:var(--gutter);scrollbar-width:none}
+  .cases li{flex:0 0 auto}
+  .case-btn{flex-direction:column;align-items:flex-start;width:8.5rem;gap:.5rem}
+  .case-btn small{display:none}
+  .steps,.steps.six{grid-template-columns:1fr 1fr;row-gap:2.25rem}
+  .ruler{display:none}
+  .step:before{display:none}
+  .step{border-top:1px solid rgba(43,46,38,.25);padding-top:1rem}
+  .final-actions{align-items:stretch}
+  .final-actions .row{flex-direction:column;align-items:stretch}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot>div:first-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .steps,.steps.six{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+  .viewer-bar{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div class="noise" aria-hidden="true"></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 26 16"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 8.5C5 2.5 21 2.5 25 8.5C21 14 5 14 1 8.5Z"/><circle cx="13" cy="8.3" r="3.2"/><path d="M3 4C7-.3 19-.3 23 4" opacity=".6"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M5 19L19 5M19 5h-7M19 5v7"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#topo"><svg><use href="#i-eye"/></svg>Dra. Claudia Ottaiano</a>
+    <nav class="nav-links" id="menu" aria-label="Principal">
+      <a href="#resultados">O que muda</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-primary nav-cta js-wa" data-msg="Olá, Dra. Claudia! Vim pelo site e gostaria de agendar uma avaliação de blefaroplastia." href="#"><svg><use href="#i-wa"/></svg>Agendar avaliação</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="topo" aria-labelledby="hero-title" data-tone="light">
+  <div class="hero-photo" style="--ratio:.75">
+    <div class="hero-frame">
+      <img class="enter-photo" src="fotos/hero.jpg" width="1086" height="1448" alt="Dra. Claudia Ottaiano, oftalmologista, em retrato de blazer branco." fetchpriority="high">
+    </div>
+    <p class="hero-cap enter-up" style="--d:.9s"><b>Dra. Claudia Ottaiano</b><span>Oftalmologista · CRM-SP 130805 · RQE 76450</span></p>
+  </div>
+  <div class="hero-text">
+    <div class="inner">
+      <h1 id="hero-title" class="display-xl">
+        <span class="line-mask"><span class="line-inner" style="--i:0">Blefaroplastia</span></span>
+        <span class="line-mask"><span class="line-inner" style="--i:1">para quem ouve “tá cansada?”</span></span>
+        <span class="line-mask"><span class="line-inner" style="--i:2">e não está.</span></span>
+      </h1>
+      <div class="enter-up" style="--d:.25s">
+        <p class="hero-lead">O olhar descansado começa no planejamento.</p>
+        <p class="hero-sub muted">Cirurgia das pálpebras em Marília com uma oftalmologista que cuida da estética e da saúde dos seus olhos ao mesmo tempo. Você continua com a sua cara. Só deixa de parecer cansada.</p>
+      </div>
+      <div class="hero-actions enter-up" style="--d:.35s">
+        <a class="btn btn-primary js-wa" href="#" data-msg="Olá, Dra. Claudia! Vim pelo site e gostaria de agendar uma avaliação de blefaroplastia."><svg><use href="#i-wa"/></svg>Agendar minha avaliação</a>
+        <a class="link-draw" href="#resultados">Ver o que muda</a>
+      </div>
+      <p class="hero-mobile-id">Dra. Claudia Ottaiano, oftalmologista · CRM-SP 130805 · RQE 76450</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS / O QUE MUDA -->
+<section class="dark on-dark pad" id="resultados" data-tone="dark" aria-labelledby="res-title">
+  <div class="wrap">
+    <div class="res-grid">
+      <div class="res-head rv">
+        <h2 class="display-lg" id="res-title">O que muda no olhar</h2>
+        <p class="muted">Cada pálpebra tem uma causa diferente para o cansaço. Escolha a técnica, arraste a régua e veja o antes e o depois, ou compare lado a lado.</p>
+        <div class="chips" role="group" aria-label="Filtrar por região">
+          <button class="chip" aria-pressed="true" data-f="todos">Todos</button>
+          <button class="chip" aria-pressed="false" data-f="sup">Pálpebra superior</button>
+          <button class="chip" aria-pressed="false" data-f="inf">Pálpebra inferior</button>
+          <button class="chip" aria-pressed="false" data-f="pele">Pele e laser</button>
+        </div>
+        <ul class="cases" id="cases" aria-label="Técnicas"></ul>
+      </div>
+      <div class="rv">
+        <div class="viewer-bar">
+          <div class="seg" role="group" aria-label="Modo de comparação">
+            <button aria-pressed="true" data-mode="slide">Deslizar</button>
+            <button aria-pressed="false" data-mode="side">Lado a lado</button>
+          </div>
+          <button class="marks-btn" aria-pressed="true" id="marks"><svg><use href="#i-mark"/></svg>Marcações</button>
+        </div>
+        <div class="compare" id="compare" style="--pos:50%">
+          <div class="layer before" id="before"></div>
+          <div class="layer after" id="after"></div>
+          <span class="tag l">Antes</span><span class="tag r">Depois</span>
+          <div class="handle"><span><svg width="16" height="16"><use href="#i-arrow"/></svg></span></div>
+          <input class="compare-range" id="range" type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois" aria-valuetext="50% da imagem mostra o depois">
+          <span class="credit">Ilustração didática</span>
+        </div>
+        <p class="case-desc" id="case-desc"></p>
+        <a class="case-cta js-wa link-draw" href="#" data-msg="Olá, Dra. Claudia! Vi as técnicas no site e quero agendar uma avaliação para entender o que faz sentido no meu caso.">Quero saber o que faz sentido para o meu olhar</a>
+      </div>
+    </div>
+    <p class="disclaimer">Ilustrações didáticas criadas para explicar o que cada técnica corrige. Não representam pacientes reais. Os resultados variam de pessoa para pessoa e dependem de avaliação individual. Responsável técnica: Dra. Claudia Ottaiano, CRM-SP 130805, RQE 76450.</p>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="dark on-dark pad sobre" id="sobre" data-tone="dark" aria-labelledby="sobre-title">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo rv"><img src="fotos/dra-claudia.jpg" alt="Dra. Claudia Ottaiano em seu consultório, com seus certificados ao fundo." loading="lazy"></div>
+    <div class="sobre-copy rv">
+      <h2 class="display-lg" id="sobre-title">Dra. Claudia Ottaiano</h2>
+      <p>Oi, eu sou a Claudia. Sou oftalmologista formada pela Universidade Federal de São Paulo (UNIFESP), com fellowship em Cirurgia Plástica Ocular pela FAMEMA.</p>
+      <p>Há mais de 15 anos eu trabalho só com a região dos olhos: pálpebras, sobrancelhas e rejuvenescimento ao redor do olhar. A blefaroplastia é a cirurgia que eu mais faço. Está na minha rotina toda semana, e é a parte da medicina que eu mais amo.</p>
+      <p>Muita gente chega no consultório com medo: de ficar diferente, de doer, de “olho repuxado”. Por isso eu explico tudo antes. Quando você entende o que vai ser feito e por quê, a decisão fica leve.</p>
+      <p class="gold">Eu busco um resultado natural e elegante, sem exagero. Do tipo que ninguém aponta, mas todo mundo percebe.</p>
+      <div class="facts">
+        <div><small>Formação</small><span>Oftalmologia, UNIFESP</span></div>
+        <div><small>Especialização</small><span>Fellowship em Cirurgia Plástica Ocular, FAMEMA</span></div>
+        <div><small>Registro</small><span>CRM-SP 130805 · RQE 76450</span></div>
+        <div><small>Atendimento</small><span>Marília/SP · particular e Unimed</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="pad" id="como-funciona" data-tone="light" aria-labelledby="cf-title">
+  <div class="wrap">
+    <h2 class="display-lg rv" id="cf-title">Como funciona a avaliação</h2>
+    <div class="ruler rv" aria-hidden="true"></div>
+    <ol class="steps rv" style="list-style:none;margin:0;padding:0">
+      <li class="step"><span class="n">1</span><h3>Conversa</h3><p>O que te incomoda no espelho e o que você não quer perder.</p></li>
+      <li class="step"><span class="n">2</span><h3>Exame dos olhos</h3><p>Pálpebras, lubrificação, sobrancelhas e saúde ocular.</p></li>
+      <li class="step"><span class="n">3</span><h3>Plano</h3><p>Qual técnica, por que ela, riscos e alternativas. Tudo explicado.</p></li>
+      <li class="step"><span class="n">4</span><h3>Cirurgia</h3><p>Ambulatorial, de 1 a 2 horas, e você volta para casa no mesmo dia.</p></li>
+      <li class="step"><span class="n">5</span><h3>Acompanhamento</h3><p>Retornos programados até o resultado final.</p></li>
+    </ol>
+
+    <h2 class="display-lg rv" style="margin-top:5rem">A recuperação</h2>
+    <p class="muted rv" style="margin:.9rem 0 0;max-width:36rem">A dor costuma ser pequena. O que mais aparece é inchaço e roxo, que vão embora aos poucos. Os prazos abaixo são uma média e variam de pessoa para pessoa.</p>
+    <div class="ruler rv" aria-hidden="true"></div>
+    <ol class="steps six rv" style="list-style:none;margin:0;padding:0">
+      <li class="step"><span class="n">Dias 0 a 2</span><h3>Repouso</h3><p>Compressas frias e cabeceira elevada.</p></li>
+      <li class="step"><span class="n">Dias 5 a 7</span><h3>Pontos</h3><p>Retirada dos pontos.</p></li>
+      <li class="step"><span class="n">Dias 7 a 10</span><h3>Rotina</h3><p>Volta ao trabalho, à maquiagem e ao protetor solar.</p></li>
+      <li class="step"><span class="n">1 mês</span><h3>Aparece</h3><p>O resultado começa a ficar evidente.</p></li>
+      <li class="step"><span class="n">3 meses</span><h3>Assenta</h3><p>A cicatriz fica cada vez mais discreta.</p></li>
+      <li class="step"><span class="n">6 meses</span><h3>Final</h3><p>Cicatrização completa.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- DÚVIDAS -->
+<section class="pad" id="duvidas" data-tone="light" style="padding-top:0" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="rv">
+      <h2 class="display-lg" id="faq-title">Dúvidas frequentes</h2>
+      <p class="muted" style="margin:.9rem 0 0;max-width:34rem">As perguntas que mais chegam no consultório e no Instagram. Se a sua não estiver aqui, é só chamar.</p>
+    </div>
+    <div class="faq-grid rv">
+      <div class="faq-col">
+        <h3>Sobre a cirurgia</h3>
+        <details><summary>Dói?</summary><p>A cirurgia é feita com anestesia, então você não sente dor durante o procedimento. Depois, o desconforto costuma ser pequeno e controlado com os remédios receitados.</p></details>
+        <details><summary>Vou ficar com cara de “olho operado”?</summary><p>O objetivo é justamente o contrário. Só o necessário é retirado ou reposicionado, preservando o formato natural dos seus olhos.</p></details>
+        <details><summary>Quanto tempo leva a recuperação?</summary><p>A maioria volta à rotina entre 7 e 10 dias. Os pontos saem entre o 5º e o 7º dia, e o resultado final aparece em cerca de 6 meses.</p></details>
+        <details><summary>A cicatriz aparece?</summary><p>As incisões ficam nas dobras naturais, rente aos cílios ou por dentro da pálpebra (na transconjuntival, sem cicatriz externa). A pele da pálpebra cicatriza muito bem.</p></details>
+        <details><summary>O resultado dura?</summary><p>É duradouro. A pele retirada não volta, mas o envelhecimento natural continua. Protetor solar e cuidado com a pele ajudam a manter.</p></details>
+        <details><summary>Quais os riscos?</summary><p>Toda cirurgia tem riscos, como inchaço prolongado, olho seco temporário ou assimetria. Eles são explicados na avaliação e no termo de consentimento, antes de qualquer decisão.</p></details>
+      </div>
+      <div class="faq-col">
+        <h3>Antes de decidir</h3>
+        <details><summary>Por que operar com uma oftalmologista?</summary><p>A pálpebra não é só estética: ela protege o olho, espalha a lágrima e comanda o piscar. Quem opera precisa cuidar da aparência e da função ao mesmo tempo.</p></details>
+        <details><summary>Qual a idade certa?</summary><p>Não existe idade mínima nem máxima. É mais comum depois dos 40, mas a genética pode antecipar. O que define é a indicação.</p></details>
+        <details><summary>O laser de CO₂ substitui a cirurgia?</summary><p>Não. Ele melhora textura, rugas finas e firmeza. Quando sobra pele ou existem bolsas, a correção é cirúrgica.</p></details>
+        <details><summary>Toda olheira se resolve com cirurgia?</summary><p>Não. Algumas olheiras são de pigmento ou de vasos, e não de gordura. Por isso a avaliação vem antes de qualquer indicação.</p></details>
+        <details><summary>Quem não pode fazer?</summary><p>Olho seco importante, glaucoma, doenças da tireoide, problemas de coagulação e tabagismo pedem atenção ou tratamento antes.</p></details>
+        <details><summary>Atende pelo convênio?</summary><p>A consulta pode ser particular ou pela Unimed. As condições da cirurgia são explicadas na avaliação, de acordo com o seu caso.</p></details>
+      </div>
+    </div>
+    <p class="faq-more rv">Ficou alguma dúvida? <a class="js-wa" href="#" data-msg="Olá, Dra. Claudia! Tenho uma dúvida antes de agendar a avaliação.">Pergunte pelo WhatsApp</a></p>
+  </div>
+</section>
+</main>
+
+<!-- FINAL + FOOTER -->
+<footer class="dark on-dark pad" id="contato" data-tone="dark">
+  <div class="wrap">
+    <div class="final rv">
+      <div>
+        <h2 class="display-xl">E se o cansaço do seu olhar tiver solução?</h2>
+        <p>Tudo começa com uma conversa: entender o que te incomoda, o que você quer manter e o que realmente faz sentido para os seus olhos. Sem compromisso de operar.</p>
+      </div>
+      <div class="final-actions">
+        <div class="row">
+          <a class="btn btn-gold js-wa" href="#" data-msg="Olá, Dra. Claudia! Vim pelo site e gostaria de agendar uma avaliação de blefaroplastia."><svg><use href="#i-wa"/></svg>Agendar minha avaliação</a>
+          <a class="link-draw js-wa" href="#" data-msg="Olá, Dra. Claudia! Tenho uma dúvida antes de agendar a avaliação." style="font-size:.95rem">Tirar uma dúvida antes</a>
+        </div>
+        <small>WhatsApp (14) 99601-0011 · Marília/SP</small>
+      </div>
+    </div>
+    <div class="foot">
+      <div>
+        <a class="brand" href="#topo"><svg><use href="#i-eye"/></svg>Dra. Claudia Ottaiano</a>
+        <p style="margin-top:.9rem;color:rgba(245,244,239,.6)">Oftalmologista · Cirurgia Plástica Ocular</p>
+        <p style="color:rgba(245,244,239,.6)">CRM-SP 130805 · RQE 76450 · WhatsApp (14) 99601-0011</p>
+      </div>
+      <div><h4>Atendimento</h4><p>Marília/SP</p><p>Particular e Unimed</p></div>
+      <div><h4>Redes</h4><p><a href="https://www.instagram.com/dra.claudia.ottaiano/" target="_blank" rel="noopener" class="ig" aria-label="Instagram @dra.claudia.ottaiano"><svg aria-hidden="true"><use href="#i-ig"/></svg>@dra.claudia.ottaiano</a></p></div>
+      <div><h4>Site</h4><p><a href="#resultados">O que muda</a></p><p><a href="#duvidas">Dúvidas</a></p></div>
+    </div>
+    <p class="legal">Conteúdo informativo. Não substitui avaliação individual. Resultados variam de pessoa para pessoa. Responsável técnica: Dra. Claudia Ottaiano, oftalmologista, CRM-SP 130805, RQE 76450.<br>© <span id="ano">2026</span> Dra. Claudia Ottaiano</p>
+  </div>
+</footer>
+
+<script>
+/* ===== WhatsApp ===== */
+var WHATSAPP = '5514996010011';
+document.querySelectorAll('.js-wa').forEach(function(a){
+  a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(a.dataset.msg || 'Olá, Dra. Claudia! Vim pelo site.');
+  a.target = '_blank'; a.rel = 'noopener noreferrer';
+});
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+/* ===== Ilustração do olho (antes/depois) ===== */
+function eye(o, opt){
+  opt = opt || {};
+  var h = o.hood||0, b = o.bags||0, l = o.lines||0, c = o.crease==null ? 1-h : o.crease;
+  var id = 'e' + Math.random().toString(36).slice(2,8);
+  var vb = opt.thumb ? '110 200 300 260' : '40 92 420 525';
+  var s = '<svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
+   + '<defs><linearGradient id="'+id+'s" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="700"><stop offset="0" stop-color="#eedfd2"/><stop offset="1" stop-color="#e1c7b5"/></linearGradient>'
+   + '<radialGradient id="'+id+'i" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#8a7258"/><stop offset="1" stop-color="#3e3024"/></radialGradient>'
+   + '<clipPath id="'+id+'c"><path d="M150 332 C192 286 292 280 366 330 C318 362 214 372 150 332 Z"/></clipPath></defs>'
+   + '<rect x="0" y="0" width="520" height="700" fill="url(#'+id+'s)"/>'
+   // sombra da órbita
+   + '<ellipse cx="258" cy="318" rx="185" ry="120" fill="#c9a690" opacity=".16"/>'
+   // sobrancelha
+   + '<path d="M92 214 C150 170 252 158 332 170 C362 175 388 188 404 202 C386 198 360 191 330 189 C256 182 160 194 98 224 Z" fill="#6f5646"/>'
+   // olho
+   + '<path d="M150 332 C192 286 292 280 366 330 C318 362 214 372 150 332 Z" fill="#f7f2ec"/>'
+   + '<g clip-path="url(#'+id+'c)"><circle cx="254" cy="326" r="37" fill="url(#'+id+'i)"/><circle cx="254" cy="326" r="14" fill="#15100c"/><circle cx="265" cy="314" r="5" fill="#fff" opacity=".85"/>'
+   + '<path d="M150 332 C192 286 292 280 366 330 L366 290 L150 290 Z" fill="#9a7a66" opacity=".18"/></g>'
+   + '<path d="M150 332 C192 286 292 280 366 330" fill="none" stroke="#3a2a22" stroke-width="4" stroke-linecap="round"/>'
+   + '<path d="M150 332 C214 372 318 362 366 330" fill="none" stroke="#9b7764" stroke-width="2"/>'
+   + lashes()
+   // sulco palpebral (depois)
+   + '<path d="M138 302 C188 246 300 238 374 298" fill="none" stroke="#a97f6a" stroke-width="2.5" stroke-linecap="round" opacity="'+(c*.9).toFixed(2)+'"/>';
+  // excesso de pele (antes): dobra que cai sobre os cílios e se funde com a pele
+  if (h > .05){
+    var y1=(292+h*14).toFixed(1), y2=(288+h*18).toFixed(1), y3=(312+h*16).toFixed(1);
+    var fold='M134 300 C188 244 302 236 388 294 L388 '+y3+' C300 '+y2+' 185 '+y1+' 134 312 Z';
+    var edge='M134 312 C185 '+y1+' 300 '+y2+' 388 '+y3;
+    s += '<defs><clipPath id="'+id+'f"><path d="'+fold+'"/></clipPath><filter id="'+id+'b" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>'
+      + '<path d="'+edge+'" transform="translate(0 6)" fill="none" stroke="#5e3f33" stroke-width="9" opacity="'+(h*.22).toFixed(2)+'" filter="url(#'+id+'b)"/>'
+      + '<path d="'+fold+'" fill="url(#'+id+'s)"/>'
+      + '<g clip-path="url(#'+id+'f)"><ellipse cx="258" cy="318" rx="185" ry="120" fill="#c9a690" opacity=".16"/></g>'
+      + '<path d="'+edge+'" fill="none" stroke="#a2796a" stroke-width="2.2" stroke-linecap="round"/>'
+      + '<path d="M150 268 C204 232 296 228 362 262" fill="none" stroke="#b9917c" stroke-width="1.4" opacity="'+(h*.5).toFixed(2)+'"/>';
+  }
+  // bolsas (antes)
+  s += '<path d="M156 356 C206 '+(392+b*22).toFixed(0)+' 302 '+(390+b*22).toFixed(0)+' 352 358" fill="none" stroke="#a7826e" stroke-width="2" opacity="'+(.3+b*.6).toFixed(2)+'"/>';
+  if (b > .05){
+    s += '<path d="M156 356 C206 414 302 412 352 358 C334 404 296 432 252 434 C208 434 176 404 156 356 Z" fill="#8c5f48" opacity="'+(b*.17).toFixed(2)+'"/>'
+      + '<path d="M168 404 C210 452 296 452 336 408" fill="none" stroke="#9b735f" stroke-width="2" opacity="'+(b*.55).toFixed(2)+'"/>';
+  }
+  // rugas finas (antes laser)
+  if (l > .05){
+    s += '<g fill="none" stroke="#a77f6b" stroke-width="1.6" stroke-linecap="round" opacity="'+(l*.8).toFixed(2)+'">'
+      + '<path d="M384 316 C402 306 418 300 438 296"/><path d="M388 330 C408 328 424 330 444 334"/><path d="M384 344 C402 354 416 362 432 374"/>'
+      + '<path d="M392 322 C410 316 424 314 436 314" opacity=".6"/><path d="M200 388 C232 396 272 396 304 386"/><path d="M214 402 C240 408 270 408 294 400" opacity=".6"/></g>';
+  }
+  // marcações (depois)
+  if (opt.marks){
+    s += '<g class="mk" fill="none" stroke="#8a6a47" stroke-width="1.6" stroke-linecap="round">';
+    opt.marks.forEach(function(m){
+      s += '<path d="M'+m[0]+' '+m[1]+' L'+m[2]+' '+m[3]+'"/><circle cx="'+m[0]+'" cy="'+m[1]+'" r="4" fill="#8a6a47" stroke="none"/>'
+        + '<text x="'+(m[2]+(m[5]==='end'?-8:8))+'" y="'+(m[3]+5)+'" fill="#2b2e26" stroke="none" font-family="Red Hat Text,Arial" font-size="17" font-weight="500" text-anchor="'+(m[5]||'start')+'">'+m[4]+'</text>';
+    });
+    s += '</g>';
+  }
+  return s + '</svg>';
+}
+function lashes(){
+  var p = '', P0=[150,332],P1=[192,286],P2=[292,280],P3=[366,330];
+  for (var i=1;i<12;i++){
+    var t=i/12, u=1-t;
+    var x=u*u*u*P0[0]+3*u*u*t*P1[0]+3*u*t*t*P2[0]+t*t*t*P3[0];
+    var y=u*u*u*P0[1]+3*u*u*t*P1[1]+3*u*t*t*P2[1]+t*t*t*P3[1];
+    var dx=(t-.45)*26, len=14+Math.sin(t*Math.PI)*6;
+    p += 'M'+x.toFixed(1)+' '+y.toFixed(1)+' q'+(dx*.3).toFixed(1)+' '+(-len*.6).toFixed(1)+' '+dx.toFixed(1)+' '+(-len).toFixed(1)+' ';
+  }
+  return '<path d="'+p+'" fill="none" stroke="#2e211b" stroke-width="2" stroke-linecap="round"/>';
+}
+
+var CASES = [
+  {id:'sup', f:'sup', t:'Blefaroplastia superior', s:'Pálpebra de cima · pele pesando',
+   a:{hood:1,bags:.25,lines:.2}, d:{hood:0,bags:.25,lines:.2},
+   m:[[380,296,446,250,'dobra aberta','end'],[166,276,84,238,'sulco natural','start']],
+   desc:'A pele que caía sobre os cílios sai e a dobra da pálpebra volta a aparecer. O olhar abre, a maquiagem volta a ter espaço e o formato dos seus olhos continua o mesmo.'},
+  {id:'inf', f:'inf', t:'Blefaroplastia inferior', s:'Pálpebra de baixo · bolsas de gordura',
+   a:{hood:0,bags:1,lines:.2}, d:{hood:0,bags:0,lines:.2},
+   m:[[300,404,404,470,'bolsa tratada','end'],[190,410,96,492,'olheira suavizada','start']],
+   desc:'As bolsas abaixo dos olhos são retiradas ou reposicionadas, e a passagem entre pálpebra e bochecha fica mais suave. É ali que mora boa parte do ar de cansaço.'},
+  {id:'ambas', f:'sup inf', t:'Superior e inferior', s:'As duas pálpebras no mesmo plano',
+   a:{hood:1,bags:1,lines:.3}, d:{hood:0,bags:0,lines:.3},
+   m:[[380,296,446,250,'dobra aberta','end'],[300,404,404,470,'bolsa tratada','end']],
+   desc:'Quando cima e baixo pedem cuidado, as duas podem ser tratadas no mesmo tempo cirúrgico. Uma recuperação só, com resultado equilibrado no olhar inteiro.'},
+  {id:'trans', f:'inf', t:'Transconjuntival', s:'Bolsas sem sobra de pele',
+   a:{hood:0,bags:.8,lines:0}, d:{hood:0,bags:0,lines:0},
+   m:[[300,404,404,470,'sem cicatriz externa','end']],
+   desc:'As bolsas são tratadas por dentro da pálpebra inferior. Indicada quando a pele está boa e o problema é só a gordura. Do lado de fora, nenhuma cicatriz.'},
+  {id:'laser', f:'pele', t:'Laser de CO₂', s:'Pele · rugas finas e textura',
+   a:{hood:0,bags:.15,lines:1}, d:{hood:0,bags:.15,lines:.1},
+   m:[[420,330,404,250,'rugas finas suavizadas','end'],[250,396,96,500,'textura da pele','start']],
+   desc:'O laser estimula colágeno e melhora rugas finas, textura e firmeza ao redor dos olhos. Ele complementa a cirurgia, mas não tira pele sobrando nem bolsas.'}
+];
+
+var cur = CASES[0], list = document.getElementById('cases');
+CASES.forEach(function(c){
+  var li = document.createElement('li');
+  li.innerHTML = '<button class="case-btn" data-id="'+c.id+'" data-f="'+c.f+'" aria-pressed="false"><span class="case-thumb">'+eye(c.a,{thumb:1})+'</span><span><b>'+c.t+'</b><small>'+c.s+'</small></span></button>';
+  list.appendChild(li);
+});
+
+var before = document.getElementById('before'), after = document.getElementById('after'), cmp = document.getElementById('compare');
+function show(id){
+  cur = CASES.filter(function(c){return c.id===id;})[0] || CASES[0];
+  before.innerHTML = eye(cur.a);
+  after.innerHTML = eye(cur.d,{marks:cur.m});
+  document.getElementById('case-desc').textContent = cur.desc;
+  list.querySelectorAll('.case-btn').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.id===cur.id); });
+  document.getElementById('range').setAttribute('aria-label','Comparar antes e depois: '+cur.t);
+}
+list.addEventListener('click', function(e){ var b = e.target.closest('.case-btn'); if (b) show(b.dataset.id); });
+show('sup');
+
+var range = document.getElementById('range');
+range.addEventListener('input', function(){
+  cmp.style.setProperty('--pos', range.value + '%');
+  range.setAttribute('aria-valuetext', (100-range.value) + '% da imagem mostra o depois');
+});
+document.querySelectorAll('.seg button').forEach(function(b){
+  b.addEventListener('click', function(){
+    document.querySelectorAll('.seg button').forEach(function(x){ x.setAttribute('aria-pressed', x===b); });
+    cmp.classList.toggle('side', b.dataset.mode==='side');
+  });
+});
+var marks = document.getElementById('marks');
+marks.addEventListener('click', function(){
+  var on = marks.getAttribute('aria-pressed') !== 'true';
+  marks.setAttribute('aria-pressed', on); cmp.classList.toggle('marks-off', !on);
+});
+document.querySelectorAll('.chip').forEach(function(ch){
+  ch.addEventListener('click', function(){
+    document.querySelectorAll('.chip').forEach(function(x){ x.setAttribute('aria-pressed', x===ch); });
+    var f = ch.dataset.f, first = null;
+    list.querySelectorAll('.case-btn').forEach(function(b){
+      var ok = f==='todos' || b.dataset.f.split(' ').indexOf(f) > -1;
+      b.classList.toggle('hidden', !ok);
+      if (ok && !first) first = b.dataset.id;
+    });
+    if (first) show(first);
+  });
+});
+
+/* ===== Menu: fundo e tom conforme a seção ===== */
+var nav = document.getElementById('nav'), hero = document.getElementById('topo');
+var toned = [].slice.call(document.querySelectorAll('[data-tone]'));
+function onScroll(){
+  var y = window.scrollY, h = nav.offsetHeight;
+  nav.classList.toggle('solid', y > hero.offsetHeight * .6);
+  var tone = 'light';
+  for (var i=0;i<toned.length;i++){
+    var r = toned[i].getBoundingClientRect();
+    if (r.top <= h/2 && r.bottom > h/2){ tone = toned[i].dataset.tone; break; }
+  }
+  nav.classList.toggle('dark', tone === 'dark' && nav.classList.contains('solid'));
+}
+window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+var mb = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+mb.addEventListener('click', function(){ var o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ menu.classList.remove('open'); mb.setAttribute('aria-expanded', false); }); });
+
+/* ===== Revelar ao rolar ===== */
+if ('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+} else { document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); }); }
+</script>
+</body>
+</html>
